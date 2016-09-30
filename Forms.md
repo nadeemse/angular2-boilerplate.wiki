@@ -41,8 +41,8 @@ How our HTML view will look like please refer to **src/app/account/login/account
 
 
 > For more information visit 
-1. https://angular.io/docs/ts/latest/guide/forms.html
-1. https://scotch.io/tutorials/using-angular-2s-template-driven-forms
+1. http://blog.angular-university.io/introduction-to-angular-2-forms-template-driven-vs-model-driven/
+2. https://angular.io/docs/ts/latest/guide/forms.html
 
 
 
