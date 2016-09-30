@@ -12,7 +12,9 @@ Angular 2 derives the form for you, whenever it encounters a <form> tag in your 
 
 We will build a Login form to capture user login data based on ## Login Model class that exist in path "core/models/login" & account.service Service class that exist in **src/appcore/services/account.service**.
 
-> Before Start working on Template Driven forms Don't forget to import "FormsModule" and add into "imports" Array. because of FormsModule to perform basic forms operations.for reference check account.module.ts file in "account/account.module.ts"
+> Before Start working on Template Driven forms Don't forget to import "FormsModule" and add into "imports" Array. Unlike the case of AngularJs, ngModel and other form-related directives are not available by default, we need to explicitly import them in our application module, 
+
+for reference check account.module.ts file in "account/account.module.ts"
 
 ` import { FormsModule } from '@angular/forms';`
 
