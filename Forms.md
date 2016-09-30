@@ -1,0 +1,1 @@
+There are two ways to build forms in Angular 2, namely template-driven and model-driven.
