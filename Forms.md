@@ -7,64 +7,37 @@ It depends on. If you are not doing unit testing (of course you should!), or you
 > # Template-Driven Approach 
 
 ### Introduction
-We will build a Login form to capture user login data based on ## Login Model class that exist in path "core/models/login" & account.service Service class that exist in "core/services/account.service".
 
-> Before Start working on Template Driven forms Don't forget to import "FormsModule" and add into "imports" array for reference check account.module.ts file in "account/account.module.ts"
+Angular 2 derives the form for you, whenever it encounters a <form> tag in your template. You still have to set up the controls by assigning ngControl directives.
+
+We will build a Login form to capture user login data based on ## Login Model class that exist in path "core/models/login" & account.service Service class that exist in **src/appcore/services/account.service**.
+
+> Before Start working on Template Driven forms Don't forget to import "FormsModule" and add into "imports" Array. because of FormsModule to perform basic forms operations.for reference check account.module.ts file in "account/account.module.ts"
 
 ` import { FormsModule } from '@angular/forms';`
 
-Here's the account module for our application:
+# The account.module 
 
-`import { NgModule } from '@angular/core';`
-`import { ReactiveFormsModule, FormsModule } from '@angular/forms';`
+How our account.module file will look like refer to **src/app/account/account.module.ts** file
 
-`import { AccountComponent } from '../account/account.component';`
-`import { SignupComponent } from '../account/signup/signup.component';`
-`import { LoginComponent } from '../account/login/login.component';`
-`import { ForgotPasswordComponent } from '../account/forgot-password/forgot-password.component';`
-`import { ProfileComponent } from '../account/profile/profile.component';`
+# The login.component.ts file 
 
-`import { accountRouting } from '../account/account.routing';`
+How our login.component.ts file will look like refer to **src/app/account/login/login.component.ts** file
 
-`import { SharedModule } from '../shared/shared.module';`
+# The account.service.ts file 
 
-`@NgModule({`
-    `declarations: [`
-        `AccountComponent,`
-        `SignupComponent,`
-        `LoginComponent,`
-        `ForgotPasswordComponent,`
-        `ProfileComponent`
-    `],`
-    `imports: [SharedModule, FormsModule, ReactiveFormsModule, accountRouting]`
-`})`
-`export class AccountModule {}`
+How our login.component.ts file will look like refer to **src/app/account/login/login.component.ts** file
 
 
 # The HTML View
 
-This is how our HTML view will look like.
+How our HTML view will look like please refer to **src/app/account/login/account.componenet.html** file
 
-`<form rid="barrat-login" (ngSubmit)="onSubmit(form.value)" #form="ngForm">`
-                                            `<fieldset>`
-                                                `<div class="form-group">`
-                                                    `<input class="form-control" [ngModel]="loginModel.userName" placeholder="E-mail" name="email" type="email" autofocus="">`
-                                                `</div>`
-                                                `<div class="form-group">`
-                                                    `<input class="form-control" placeholder="Password" name="password" type="password" [ngModel]="loginModel.password">`
-                                                `</div>`
-                                                `<div class="checkbox">`
-                                                    `<label>`
-                                                        `<input [ngModel]="loginModel.rememberMe" name="remember" type="checkbox" value="1">Remember Me`
-                                                    `</label>`
-                                                `</div>`
-                                                `<!-- Change this to a button or input when using this as a form -->`
-                                                `<button class="btn btn-sm btn-success" type="submit" [disabled]="!form.valid">Login</button>`
-                                            `</fieldset>`
-                                        `</form>`
+
 
 > For more information visit 
-https://angular.io/docs/ts/latest/guide/forms.html
+1. https://angular.io/docs/ts/latest/guide/forms.html
+1. https://scotch.io/tutorials/using-angular-2s-template-driven-forms
 
 
 
