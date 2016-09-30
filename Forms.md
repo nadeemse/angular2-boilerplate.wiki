@@ -18,14 +18,19 @@ We will build a Login form to capture user login data based on ## Login Model cl
 
 # The account.module 
 
+Because we are using the modular approach for our boilerplate application that gives us the flexibility to play only with the specific module, to implement login functionality we only need to play around **account** module. 
+
 How our account.module file will look like refer to **src/app/account/account.module.ts** file
 
 # The login.component.ts file 
+
+Login component provides us functionality for initializing our form module && capture form data from view in our case we are using **login** model class.
 
 How our login.component.ts file will look like refer to **src/app/account/login/login.component.ts** file
 
 # The account.service.ts file 
 
+This is our service class that is used to communicate with server basically all HTPP action will perform in this class.
 How our login.component.ts file will look like refer to **src/app/account/login/login.component.ts** file
 
 
